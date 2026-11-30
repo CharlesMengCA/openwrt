@@ -179,7 +179,7 @@ Signed-off-by: Christian Marangi <ansuelsmth@gmail.com>
  		field = devm_regmap_field_alloc(dev, priv->chip_scu,
  						en7581_chip_scu_fields[i]);
  		if (IS_ERR(field))
-@@ -516,6 +593,71 @@ static int en7581_thermal_post_probe(str
+@@ -518,6 +595,71 @@ static int en7581_thermal_post_probe(str
  	return 0;
  }
  
@@ -251,7 +251,7 @@ Signed-off-by: Christian Marangi <ansuelsmth@gmail.com>
  static int airoha_thermal_probe(struct platform_device *pdev)
  {
  	const struct airoha_thermal_soc_data *soc_data;
-@@ -530,6 +672,7 @@ static int airoha_thermal_probe(struct p
+@@ -532,6 +674,7 @@ static int airoha_thermal_probe(struct p
  		return -ENOMEM;
  
  	priv->pllrg_protect = soc_data->pllrg_protect;
@@ -259,7 +259,7 @@ Signed-off-by: Christian Marangi <ansuelsmth@gmail.com>
  
  	if (!soc_data->probe)
  		return -EINVAL;
-@@ -558,8 +701,15 @@ static const struct airoha_thermal_soc_d
+@@ -560,8 +703,15 @@ static const struct airoha_thermal_soc_d
  	.post_probe = &en7581_thermal_post_probe,
  };
  
